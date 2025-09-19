@@ -1,0 +1,15 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - tech.evenmore.ApplicationKt.module
+
+app:
+  telegram:
+    token: ${TELEGRAM_WEBHOOK_SECRET}
+
+  notion:
+    token: ${NOTION_TOKEN}
+    contactsDb: ${NOTION_CONTACTS_DB}
+    contactsKeyProp: Telegram
